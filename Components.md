@@ -41,7 +41,7 @@ You can access the model selector by tapping on the `<selector>` text in the top
 
 This will display all the models currently installed on your Ollama server instance.
 
-The models with a star next to them are recommended models. They have been selected by me (hehe) to be listed as that. Read more under [Custom Builds](#custom-builds).
+The models with a star next to them are recommended models. They have been selected by me (hehe) to be listed as that. Read more under [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds).
 
 The `Add` button does nothing at the moment, it just opens a snack bar listing steps on how to add a model to an instance. For safety reasons, I didn't add the ability to add a model directly via name in the app.
 
