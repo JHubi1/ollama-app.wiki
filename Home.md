@@ -7,7 +7,7 @@ I'm glad you have chosen Ollama App, a modern and easy-to-use client for Ollama.
 > This app does not host a Ollama server on device, but rather connects to one and uses its api endpoint.
 > You don't know what Ollama is? Learn more at [ollama.com](https://ollama.com/).
 
-- [Ollama App](#ollama-app)
+- [Ollama App](https://github.com/JHubi1/ollama-app/wiki)
   - [Getting Started](https://github.com/JHubi1/ollama-app/wiki/Getting-Started)
     - [Installation](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#installation)
     - [Initial Setup](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#initial-setup)
