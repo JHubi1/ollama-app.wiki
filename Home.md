@@ -24,9 +24,9 @@ I'm glad you have chosen Ollama App, a modern and easy-to-use client for Ollama.
       - [Voice](https://github.com/JHubi1/ollama-app/wiki/Components#voice)
       - [Export](https://github.com/JHubi1/ollama-app/wiki/Components#export)
       - [About (and Updates)](https://github.com/JHubi1/ollama-app/wiki/Components#about-and-updates)
-  - [Contributing]()
-    - [Multilingual Interface](#multilingual-interface)
-    - [Custom Builds](#custom-builds)
-      - [Actually Building](#actually-building)
+  - [Contributing](https://github.com/JHubi1/ollama-app/wiki/Contributing)
+    - [Multilingual Interface](https://github.com/JHubi1/ollama-app/wiki/Contributing#multilingual-interface)
+    - [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
+      - [Actually Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#actually-building)
 
 Click through this list or select a page in the sidebar.
