@@ -1,4 +1,4 @@
-- [Ollama App](https://github.com/JHubi1/ollama-app)
+- [Ollama App](https://github.com/JHubi1/ollama-app/wiki)
   - [Getting Started](https://github.com/JHubi1/ollama-app/wiki/Getting-Started)
     - [Installation](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#installation)
     - [Initial Setup](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#initial-setup)
