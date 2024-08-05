@@ -4,9 +4,9 @@ Ollama App does support multiple languages. Currently, available are:
 
 - [x] English (fallback)
 - [x] German
-- [ ] Chinese (simplified)
+- [x] Chinese (simplified)
 - [ ] Italian
-- [ ] Turkish
+- [x] Turkish
 
 The tick is set if the language is translated with 100%. This might not be up-to-date, check the project page to get the latest progress.
 
