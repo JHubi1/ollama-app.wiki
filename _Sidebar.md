@@ -17,5 +17,6 @@
   - [About (and Updates)](https://github.com/JHubi1/ollama-app/wiki/Components#about-and-updates)
 ## [Contributing](https://github.com/JHubi1/ollama-app/wiki/Contributing)
 - [Translations](https://github.com/JHubi1/ollama-app/wiki/Contributing#translations)
-- [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
 - [Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#building)
+  - [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
+    - [Hiding Secrets](https://github.com/JHubi1/ollama-app/wiki/Contributing#hiding-secrets)
