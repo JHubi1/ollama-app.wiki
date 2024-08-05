@@ -20,3 +20,4 @@
 - [Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#building)
   - [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
     - [Hiding Secrets](https://github.com/JHubi1/ollama-app/wiki/Contributing#hiding-secrets)
+  - [GitHub Action](https://github.com/JHubi1/ollama-app/wiki/Contributing#github-action)
