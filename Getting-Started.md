@@ -1,20 +1,18 @@
-This page will guide you through initial setup.
-
-## Installation
-
-You'll find the latest recommended version of the Ollama App under [the releases tab](https://github.com/JHubi1/ollama-app/releases). Download the APK and install it on your Android device. That's it, now proceed to [Initial Setup](#initial-setup).
-
-Alternatively, you can also download the app from any of the following stores:
-
-[<img src="https://github.com/JHubi1/ollama-app/raw/main/assets/stores/IzzyOnDroid.png" width="215" style="padding: 5px" />](https://apt.izzysoft.de/fdroid/index/apk/com.freakurl.apps.ollama/)
+This page will guide you through initial setup for Ollama App. Following these steps is highly recommended.
 
 ## Initial Setup
 
 After installing the app and opening it for the first time, you'll encounter this popup:
 
-<img src="https://github.com/JHubi1/ollama-app/raw/main/assets/screenshots/flutter_01.png" alt="welcome instructions" height="720" />
+| <img src="https://github.com/JHubi1/ollama-app/raw/main/assets/screenshots/flutter_01.png" alt="welcome instructions" height="720" /> |
+|-|
 
-Go through the welcome dialog one by one, you should read their content, but you don't have to.
+Go through the welcome dialog one by one, you should read the page's content, but you don't have to.
+
+### Setting up the host
+
+> [!WARNING]
+> Before continuing to the next steps, you may have to follow a few extra steps to make your Ollama instance accessible from outside of your local device. Visit [issue #5](https://github.com/JHubi1/ollama-app/issues/5) to learn more.
 
 | ![initial notification](https://github.com/JHubi1/ollama-app/raw/main/assets/screenshots/flutter_02.png) | ![open sidebar](https://github.com/JHubi1/ollama-app/raw/main/assets/screenshots/flutter_26.png) | ![set host input](https://github.com/JHubi1/ollama-app/raw/main/assets/screenshots/flutter_03.png) |
 |-|-|-|
@@ -23,9 +21,8 @@ After going through that, you'll get a small snack bar notifying you that you ha
 
 In the big host text field, you have to enter the base URL of your instance. The port is required unless the port number matches the protocol (443 for HTTPS or 80 for HTTP). After that, click the save icon right next to the text field.
 
-To learn more about the host setting, visit [Settings](#host)
+To learn more about the host setting, visit [Settings](https://github.com/JHubi1/ollama-app/wiki/Components#host). You encountered any difficulties? [Open a new issue](https://github.com/JHubi1/ollama-app/issues/new)
 
-> [!IMPORTANT]
-> The Ollama server needs additional steps to be asccessible from without the local machine. To learn more, visit issue #5
+## Next Steps
 
-That's it, you can now just chat. Enter a message into the box at the bottom and click the send icon.
+You have successfully set up Ollama App. Now you can just chat. You can enter a message and press the send icon that appears. If you still want to learn more, you could visit the [Component Documentation](https://github.com/JHubi1/ollama-app/wiki/Components) and get to know with every component in detail.
