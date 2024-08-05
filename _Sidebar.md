@@ -1,6 +1,7 @@
 ## [Getting Started](https://github.com/JHubi1/ollama-app/wiki/Getting-Started)
-- [Installation](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#installation)
 - [Initial Setup](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#initial-setup)
+  - [Setting up the host](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#setting-up-the-host)
+- [Next Steps](https://github.com/JHubi1/ollama-app/wiki/Getting-Started#next-steps)
 ## [Components](https://github.com/JHubi1/ollama-app/wiki/Components)
 - [Chat View](https://github.com/JHubi1/ollama-app/wiki/Components#chat-view)
   - [Multimodal Input](https://github.com/JHubi1/ollama-app/wiki/Components#multimodal-input)
