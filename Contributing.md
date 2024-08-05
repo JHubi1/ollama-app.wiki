@@ -1,3 +1,5 @@
+Ollama App is created using [Flutter](https://flutter.dev), a modern and robust frontend framework designed to make a single codebase run on multiple target platforms. The framework itself is based on the [Dart](https://dart.dev) programming language.
+
 ## Translations
 
 Ollama App does support multiple languages. Currently, available are:
