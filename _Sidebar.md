@@ -18,4 +18,4 @@
 ## [Contributing](https://github.com/JHubi1/ollama-app/wiki/Contributing)
 - [Translations](https://github.com/JHubi1/ollama-app/wiki/Contributing#translations)
 - [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
-  - [Actually Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#actually-building)
+- [Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#building)
