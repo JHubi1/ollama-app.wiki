@@ -15,6 +15,6 @@
   - [Export](https://github.com/JHubi1/ollama-app/wiki/Components#export)
   - [About (and Updates)](https://github.com/JHubi1/ollama-app/wiki/Components#about-and-updates)
 ## [Contributing](https://github.com/JHubi1/ollama-app/wiki/Contributing)
-- [Multilingual Interface](https://github.com/JHubi1/ollama-app/wiki/Contributing#multilingual-interface)
+- [Translations](https://github.com/JHubi1/ollama-app/wiki/Contributing#translations)
 - [Custom Builds](https://github.com/JHubi1/ollama-app/wiki/Contributing#custom-builds)
   - [Actually Building](https://github.com/JHubi1/ollama-app/wiki/Contributing#actually-building)
