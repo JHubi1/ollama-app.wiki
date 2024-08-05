@@ -44,7 +44,7 @@ They can be found at the top of `lib/main.dart`. `useHost` and `useModel` decide
 
 `allowMultipleChats` simply removes the `New Chat` option in the [Side Menu](#side-menu) and will load up the only available chat on app startup.
 
-### Actually Building
+## Building
 
 But how do you create a custom build?
 
