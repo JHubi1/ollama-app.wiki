@@ -1,4 +1,4 @@
-This page will guide you through initial setup for Ollama App. Following these steps is highly recommended.
+This page will guide you through initial setup for Ollama App. Following these steps is highly recommended. You haven't installed Ollama App yet? [Follow there steps](https://github.com/JHubi1/ollama-app#installation).
 
 ## Initial Setup
 
