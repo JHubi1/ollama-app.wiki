@@ -36,7 +36,7 @@ Wait for it to finish processing. Then go to `build/.output`. There you'll find 
 ### Custom Builds
 
 > [!WARNING]
-> "Secrets", or not so publicly known host for example, entered in these options could possibly be retriefed by scanning through the code. Nothing on the client can be seen as secured. To make retrieving sensitive information more difficult, you should follow the steps in the section [Hiding Secrets](#hiding-secrets) as well.
+> "Secrets", or not so publicly known host for example, entered in these options could possibly be retrieved by scanning through the code. Nothing on the client can be seen as secured. To make retrieving sensitive information more difficult, you should follow the steps in the section [Hiding Secrets](#hiding-secrets) as well.
 
 Now it's going to get interesting. Ollama App is built in a way that you can easily create custom-builds with custom properties and behavior. The configuration values can be found at the top of `lib/main.dart`. Currently, these are available:
 
