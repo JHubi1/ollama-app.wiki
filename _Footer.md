@@ -1,1 +1,1 @@
-Scroll to <a href="#top">Top</a> &ndash; <a href="#wiki-pages-box">Nav Bar</a>
+<p align="center">Scroll to <a href="#top">Top</a> &ndash; <a href="#wiki-pages-box">Nav Bar</a></p>
